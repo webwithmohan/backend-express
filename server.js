@@ -21,7 +21,7 @@ app.get("/",(req,res) => {
             message:"Invalid Credential"
         })
     }
-    res.send("Welcome Admin")
+    res.send("Welcome Adminiiiii")
    
 })
 
