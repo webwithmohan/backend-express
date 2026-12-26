@@ -11,7 +11,18 @@ const PORT = process.env.PORT
 
 
 app.get("/",(req,res) => {
+    const {username,password} = req.body;
+    if(!username || !password){
+        return res.json({message:"i cannot get username and password"})
+
+    }
+    if(username !="mohan" || String(password) != 7989){
+        return res.json({
+            message:"Invalid Credential"
+        })
+    }
     res.send("Welcome Admin")
+   
 })
 
 app.listen(PORT || 4000,() => {
